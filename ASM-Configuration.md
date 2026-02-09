@@ -79,3 +79,9 @@ To check asm disks
 <img width="1158" height="202" alt="image" src="https://github.com/user-attachments/assets/c72f0f0a-572f-4586-b64a-1b05b05eca70" />
 
 # 4. Install Grid Software
+
+### Edit Grid user Bash_Profile but take .bash_profile backup before editing it
+
+## From Grid user,
+
+<img width="1035" height="31" alt="image" src="https://github.com/user-attachments/assets/e49af7cc-0274-4892-aeb1-bd5f14ae75cd" />
