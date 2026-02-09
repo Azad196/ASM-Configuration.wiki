@@ -56,3 +56,26 @@
 <img width="1365" height="591" alt="image" src="https://github.com/user-attachments/assets/718c7dd0-6ea7-4c38-82ac-dca982d72ba0" />
 
 <img width="1278" height="495" alt="image" src="https://github.com/user-attachments/assets/478ae6e4-deb6-4864-a54e-6d0d6326c26d" />
+
+<img width="950" height="357" alt="image" src="https://github.com/user-attachments/assets/9b0d866a-96e6-4c5e-9538-a2945ef28a95" />
+
+<img width="973" height="462" alt="image" src="https://github.com/user-attachments/assets/a78484cb-472a-423d-a350-7d6946178208" />
+
+<img width="1052" height="222" alt="image" src="https://github.com/user-attachments/assets/62e4da22-a2db-40f9-8593-9596e70d6535" />
+
+### Start virtual machine and login as root user to format the newly added disk
+<img width="1268" height="765" alt="image" src="https://github.com/user-attachments/assets/e19982d0-4a75-4966-a044-4ed48c776f6f" />
+
+### In the above output the/dev/sdb is not yet formatted. Let's create 2 partitions on sdb
+<img width="1133" height="262" alt="image" src="https://github.com/user-attachments/assets/58247e6f-ffda-4d7f-8e3a-62248f0305fd" />
+
+<img width="1243" height="768" alt="image" src="https://github.com/user-attachments/assets/7812b1ad-3d88-443b-8e32-57bae5704a15" />
+
+# 3. Create separate ASM Disk for each partition
+
+<img width="1010" height="286" alt="image" src="https://github.com/user-attachments/assets/40752c77-3aaa-4b5c-a919-fc53d2c9611f" />
+
+To check asm disks
+<img width="1158" height="202" alt="image" src="https://github.com/user-attachments/assets/ad691206-0e15-4d80-82ff-1f1ed1220f48" />
+
+# 4. Install Grid Software
