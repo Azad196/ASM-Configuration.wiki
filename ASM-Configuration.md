@@ -76,6 +76,6 @@
 <img width="1010" height="286" alt="image" src="https://github.com/user-attachments/assets/40752c77-3aaa-4b5c-a919-fc53d2c9611f" />
 
 To check asm disks
-<img width="1158" height="202" alt="image" src="https://github.com/user-attachments/assets/ad691206-0e15-4d80-82ff-1f1ed1220f48" />
+<img width="1158" height="202" alt="image" src="https://github.com/user-attachments/assets/c72f0f0a-572f-4586-b64a-1b05b05eca70" />
 
 # 4. Install Grid Software
