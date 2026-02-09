@@ -41,3 +41,18 @@
 <img width="1060" height="98" alt="image" src="https://github.com/user-attachments/assets/dd84c8b4-fc06-4ab7-a5b4-fe985bbec42c" />
 
 # 2. Configure Oracle ASM
+
+### Let us configure Oracle ASM
+<img width="1088" height="385" alt="image" src="https://github.com/user-attachments/assets/1e7ea639-8d21-4896-9457-c0253640fc24" />
+
+### Load / initiate Oracle ASM
+<img width="1007" height="162" alt="image" src="https://github.com/user-attachments/assets/c04dbf2b-b894-4931-9123-9d0c3f31fd91" />
+
+### Add 30GB  Harddisk
+<img width="1035" height="36" alt="image" src="https://github.com/user-attachments/assets/e7821707-c0ed-47f0-9db0-b3ff60ba5032" />
+
+<img width="1566" height="760" alt="image" src="https://github.com/user-attachments/assets/058b8108-7048-426b-9d55-c0d5d62cd80e" />
+
+<img width="1365" height="591" alt="image" src="https://github.com/user-attachments/assets/718c7dd0-6ea7-4c38-82ac-dca982d72ba0" />
+
+<img width="1278" height="495" alt="image" src="https://github.com/user-attachments/assets/478ae6e4-deb6-4864-a54e-6d0d6326c26d" />
