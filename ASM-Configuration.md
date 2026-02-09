@@ -30,3 +30,14 @@
 
 ### Create Grid User
 <img width="1132" height="32" alt="image" src="https://github.com/user-attachments/assets/86c6c9aa-9a3f-4cd3-9cac-091f1f2fd620" />
+
+### Change the password for Oracle and Grid user
+<img width="1015" height="290" alt="image" src="https://github.com/user-attachments/assets/caf50dbc-5f46-477b-b99f-d5230d2e0817" />
+
+### Create the Directories for Oracle Database installation
+<img width="1118" height="75" alt="image" src="https://github.com/user-attachments/assets/6f0b3ea5-3656-4905-8ef0-ff0f129b7fdc" />
+
+### Create the Directories for Oracle Grid installation
+<img width="1060" height="98" alt="image" src="https://github.com/user-attachments/assets/dd84c8b4-fc06-4ab7-a5b4-fe985bbec42c" />
+
+# 2. Configure Oracle ASM
