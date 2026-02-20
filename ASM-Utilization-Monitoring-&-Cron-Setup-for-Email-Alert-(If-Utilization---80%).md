@@ -92,6 +92,7 @@ Edit crontab for oracle user:
 
 <img width="967" height="241" alt="image" src="https://github.com/user-attachments/assets/23f038d7-e6f0-4042-a1c1-68199babd47b" />
 
+<img width="958" height="98" alt="image" src="https://github.com/user-attachments/assets/a4910aa8-4e7f-4563-986b-c23ee893507a" />
 
 ## Run every 1 Hour
 
